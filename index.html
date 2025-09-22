@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>Guess the Number!</h1>
+      <p>Guess a number between 1 and 99. You only have 7 tries!</p>
+
+      <form id="guessForm">
+        <input
+          type="number"
+          id="guessInput"
+          placeholder="Enter your guess"
+          min="1"
+          max="99"
+          required
+        />
+        <button type="button" id="Guess">Guess</button>
+        <button type="button" id="PlayAgain" style="display: none">
+          Reset
+        </button>
+      </form>
+
+      <div id="previousGuesses"></div>
+      <div id="message"></div>
+
+      <div id="stats">
+        <p>Games Won: <span id="wins">0</span></p>
+        <p>Games Lost: <span id="losses">0</span></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
